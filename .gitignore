@@ -1,0 +1,17 @@
+# Datasets
+News _dataset/*.csv
+Train.csv
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+*.env
+
+# OS junk
+.DS_Store
+Thumbs.db
